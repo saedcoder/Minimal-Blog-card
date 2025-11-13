@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+    <title>Minimal Blog Card</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-color: #FAFAF9;
+        display: flex;              /* ✅ makes centering possible */
+        align-items: center;        /* ✅ vertical center */
+        justify-content: center;    /* ✅ horizontal center */
+        font-family: "Sora", sans-serif;
+      }
+
+      .cardwrapper {
+        width: 375px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        background: white;          /* ✅ makes the card visible */
+      }
+
+      .imagewrapper img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .tag {
+        font-size: 0.625rem;
+        color: #7C19EE;
+        background-color: #E5EAF0;
+        width: fit-content;         /* ✅ adapts to text length */
+        padding: 3px 8px;
+        font-weight: 600;
+        border-radius: 32px;
+        text-align: center;
+        margin-top: 16px;
+      }
+
+      h1 {
+        font-size: 1.125rem;
+        margin-top: 20px;
+      }
+
+      .description {
+        font-size: 0.875rem;
+        color: #394150;
+        font-weight: 300;
+        margin-top: 10px;
+      }
+
+      .author {
+        font-size: 0.75rem;
+        color: #394150;
+        margin-top: 16px;
+      }
+
+      .author-info {
+        font-size: 14px;
+        margin-top: 32px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+        color: #7C19EE;
+      }
+
+      .card-author {
+        border-top: 1px solid #E5EAF0;
+        margin-top: 20px;
+        padding-top: 16px;
+      }
+      
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <div class="cardwrapper">
+        <div class="imagewrapper">
+          <img src="resources/Cactus.jpg" alt="Cactus Image" />
+        </div>
+        <div class="textwrapper">
+          <p class="tag">Design</p>
+          <h1>Embracing Minimalism</h1>
+          <p class="description">
+            From minimalist sculptures to minimalist paintings, this blog will
+            inspire you to appreciate the beauty that lies in simplicity.
+          </p>
+          
+        </div>
+        <div class="card-author">
+        <p class="author">Annie Spratt</p>
+        </div>
+      </div>
+
+      <div class="author-info">
+        Coded by <a href="https://github.com/saedcoder">Saed</a> | Challenge by
+        <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+      </div>
+    </div>
+  </body>
+</html>
